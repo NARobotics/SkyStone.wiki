@@ -18,7 +18,7 @@ Welcome to the first edition of the NA programming guide created after the 2018-
 This is an easier setup, but has the downside of not being able to share your code. I would _highly_ recommend you do the GitHub set up way instead.
 The first step is installing Android Studio. You can download it [here](https://developer.android.com/studio/). Once downloaded, run it and say yes to whatever it asks you.
 
-Next you need to download the custom FIRST base code. You can find the most updated version on their [GitHub](https://github.com/ftctechnh/ftc_app). Click clone or download -> Download Zip. Extract the file inside of the zip and name it something you will remember.
+Next you need to download the custom FIRST base code. You can find the most updated version on their [GitHub](https://github.com/FIRST-Tech-Challenge/SkyStone). Click clone or download -> Download Zip. Extract the file inside of the zip and name it something you will remember.
 
 They have an in-depth setup guide for your android studio [here](https://github.com/ftctechnh/ftc_app/wiki/Android-Studio-Tutorial) if you get lost.
 
