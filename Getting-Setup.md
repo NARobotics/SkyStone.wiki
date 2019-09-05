@@ -28,6 +28,8 @@ https://desktop.github.com/
 
 GitHubDesktop is super useful as it allows you to push/pull changes in mere seconds. Once you downloaded you can login and clone an existing repository (our repository is "Team-8095" under the NARobotics organization). Once cloned, you can open your android studio and open the project from inside of your git folder (C:\My Documents\GitHub\Team-8095). Any change you make in android studio can then be saved and commited using the GitHubDesktop app (requires a description to upload).
 
+(If you really know what you are doing then just git is probably faster but less user friendly)
+
 ### b. Setting Up Workspace
 
 Once Android Studio is done doing it’s thing, open the file you downloaded from github.
