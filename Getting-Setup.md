@@ -37,6 +37,7 @@ Here are some useful links on how to use GitHub (the online file storing platfor
 * GitBash (command line style) *my preferred platform*
 
 [Intro to Git Project Flow](https://guides.github.com/introduction/flow/)
+
 [Git Command Line Guide](https://rogerdudler.github.io/git-guide/)
 
 ### b. Setting Up Workspace
