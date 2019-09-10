@@ -6,7 +6,7 @@ Welcome to the first edition of the NA programming guide created after the 2018-
 # Table of Contents
 ### How do I start
 #### [a. Installing Android Studio + Downloading FTC Project](https://github.com/NARobotics/SkyStone/wiki/Getting-Setup#a-installing-android-studio--downloading-ftc-project-1)
-#### [b. Setting Up Workspace](https://github.com/NARobotics/SkyStone/wiki/Getting-Setup/_edit#b-setting-up-workspace-1)
+#### [b. Setting Up Workspace](https://github.com/NARobotics/SkyStone/wiki/Getting-Setup#b-setting-up-workspace-1)
 
 
 ***
