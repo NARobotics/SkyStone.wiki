@@ -14,21 +14,27 @@ Welcome to the first edition of the NA programming guide created after the 2018-
 ## How do I start?
 ### a. Installing Android Studio + Downloading FTC Project
 
+The first step is installing Android Studio. You can download it [here](https://developer.android.com/studio/). Once downloaded, run it and say yes to whatever it asks you.
+
+Next you need to download the custom FIRST base code. You can find the most updated version on their [GitHub](https://github.com/FIRST-Tech-Challenge/SkyStone). There are several ways you can continue. You can download a static zip file (one that will not update when FTC makes changes to the version numbers and will not be intractable by your teammates) or you can use GitHub to have a dynamic file system that allows for collaboration.
+
 #### _Zip File_ 
 This is an easier setup, but has the downside of not being able to share your code. I would _highly_ recommend you do the GitHub set up way instead.
-The first step is installing Android Studio. You can download it [here](https://developer.android.com/studio/). Once downloaded, run it and say yes to whatever it asks you.
 
 Next you need to download the custom FIRST base code. You can find the most updated version on their [GitHub](https://github.com/FIRST-Tech-Challenge/SkyStone). Click clone or download -> Download Zip. Extract the file inside of the zip and name it something you will remember.
 
 They have an in-depth setup guide for your android studio [here](https://github.com/ftctechnh/ftc_app/wiki/Android-Studio-Tutorial) if you get lost.
 
-#### _GitHub File_
+#### _GitHub Desktop_
 
 https://desktop.github.com/
 
-GitHubDesktop is super useful as it allows you to push/pull changes in mere seconds. Once you downloaded you can login and clone an existing repository (our repository is "Team-8095" under the NARobotics organization). Once cloned, you can open your android studio and open the project from inside of your git folder (C:\My Documents\GitHub\Team-8095). Any change you make in android studio can then be saved and commited using the GitHubDesktop app (requires a description to upload).
+GitHubDesktop is super useful as it allows you to push/pull changes in mere seconds. Once downloaded you can login and clone an existing repository (our repository is "SkyStone" under the NARobotics organization). Once cloned, you can open your android studio and open the project from inside of your git folder (C:\My Documents\GitHub\SkyStone). Any change you make in android studio can then be saved and committed using the GitHubDesktop app (requires a description to upload).
 
-(If you really know what you are doing then just git is probably faster but less user friendly)
+Here are some useful links on how to use GitHub (the online file storing platform) and Git (the code making it all work). If you are comfortable with GitHub and are interested in learning Git I would highly recommend taking a crack at it. Git is usually faster but less user friendly. There are many platforms you can use Git on:
+* GitHubDesktop (easiest to use)
+* GitKraken (nice UI for visualizing branching)
+* GitBash (command line style) *my preferred platform*
 
 ### b. Setting Up Workspace
 
