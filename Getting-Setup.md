@@ -49,7 +49,7 @@ File -> Open -> “FolderName” and click OK
 
 It will run some stuff in the background. Eventually windows will start to pop up in your bottom right corner or in your console (see picture below) asking you to update or import things (gradel needs a lot of additional files that are not contained within your initial download). Click on them and keep progressing through their windows.
 
-[[Image]](http://prntscr.com/kvheci)
+![](http://prntscr.com/kvheci)
 
 Once the popups and error messages have gone away, we can continue. 
 
