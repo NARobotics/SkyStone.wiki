@@ -36,6 +36,9 @@ Here are some useful links on how to use GitHub (the online file storing platfor
 * GitKraken (nice UI for visualizing branching)
 * GitBash (command line style) *my preferred platform*
 
+[Intro to Git Project Flow](https://guides.github.com/introduction/flow/)
+[Git Command Line Guide](https://rogerdudler.github.io/git-guide/)
+
 ### b. Setting Up Workspace
 
 Once Android Studio is done doing it’s thing, open the file you downloaded from github.
